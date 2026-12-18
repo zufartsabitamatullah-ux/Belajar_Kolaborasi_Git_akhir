@@ -4,4 +4,5 @@ Nama Lengkap Kamu : Zufar Tsabit Amatullah - Temanggung
 
 Saya senang belajar Git Source Control di Gamelab Indonesia
 
-"Mengerjakan Tugas Akhir GIT"
+Catatan 1: "Mengerjakan Tugas Akhir GIT"
+Catatan 2: "Latihan Gamelab"
